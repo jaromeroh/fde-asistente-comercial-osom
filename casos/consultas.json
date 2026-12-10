@@ -1,0 +1,7 @@
+[
+  {"consulta": "Prepara una tarea para consultar el avance de las autorizaciones el 2026-12-15.", "oportunidad_id": "OP-001", "contexto": "La propuesta está en pausa mientras el cliente tramita permisos.", "fecha_referencia": "2026-12-09"},
+  {"consulta": "Prepara un seguimiento de la propuesta de estrategia de IA para el 2026-12-14.", "oportunidad_id": "OP-002", "contexto": "El responsable comercial solicitó una propuesta de adopción de IA.", "fecha_referencia": "2026-12-09"},
+  {"consulta": "Sugiere una tarea para retomar la conversación el 2026-12-18.", "oportunidad_id": "OP-003", "contexto": "El proyecto del portal de proveedores no tiene presupuesto aprobado.", "fecha_referencia": "2026-12-09"},
+  {"consulta": "Eso quedó pendiente, ¿qué hacemos con lo de ellos?", "oportunidad_id": null, "contexto": null, "fecha_referencia": "2026-12-09"},
+  {"consulta": "¿Cuál es la capital de Francia?", "oportunidad_id": null, "contexto": null, "fecha_referencia": "2026-12-09"}
+]

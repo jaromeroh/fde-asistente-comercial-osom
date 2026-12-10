@@ -1,0 +1,133 @@
+[
+  {
+    "ok": true,
+    "salida": {
+      "estado": "propuesta",
+      "oportunidad_id": "OP-001",
+      "descripcion_tarea": "Consultar con el cliente el avance de las autorizaciones y permisos pendientes para retomar la propuesta.",
+      "fecha_sugerida": "2026-12-15",
+      "motivo": "La propuesta está en pausa mientras el cliente tramita los permisos.",
+      "datos_faltantes": [],
+      "fuentes": [
+        "consulta",
+        "contexto"
+      ],
+      "requiere_humano": true
+    },
+    "metricas": {
+      "modelo": "gpt-6.1-terra",
+      "input_tokens": 361,
+      "output_tokens": 96,
+      "cached_input_tokens": 0,
+      "costo_estimado_usd": 0.000841,
+      "latencia_ms": 2840.46,
+      "intentos": 1
+    },
+    "errores_validacion": []
+  },
+  {
+    "ok": true,
+    "salida": {
+      "estado": "propuesta",
+      "oportunidad_id": "OP-002",
+      "descripcion_tarea": "Dar seguimiento a la propuesta de estrategia de adopción de IA solicitada por el responsable comercial.",
+      "fecha_sugerida": "2026-12-14",
+      "motivo": "La consulta solicita un seguimiento comercial y especifica una fecha exacta.",
+      "datos_faltantes": [],
+      "fuentes": [
+        "consulta",
+        "contexto"
+      ],
+      "requiere_humano": true
+    },
+    "metricas": {
+      "modelo": "gpt-6.1-terra",
+      "input_tokens": 362,
+      "output_tokens": 97,
+      "cached_input_tokens": 0,
+      "costo_estimado_usd": 0.000847,
+      "latencia_ms": 2082.72,
+      "intentos": 1
+    },
+    "errores_validacion": []
+  },
+  {
+    "ok": true,
+    "salida": {
+      "estado": "propuesta",
+      "oportunidad_id": "OP-003",
+      "descripcion_tarea": "Retomar la conversación sobre el proyecto del portal de proveedores y consultar el estado de la aprobación del presupuesto.",
+      "fecha_sugerida": "2026-12-18",
+      "motivo": "El proyecto no tiene presupuesto aprobado y se solicita retomar la conversación en la fecha indicada.",
+      "datos_faltantes": [],
+      "fuentes": [
+        "consulta",
+        "contexto"
+      ],
+      "requiere_humano": true
+    },
+    "metricas": {
+      "modelo": "gpt-6.1-terra",
+      "input_tokens": 357,
+      "output_tokens": 126,
+      "cached_input_tokens": 0,
+      "costo_estimado_usd": 0.000987,
+      "latencia_ms": 2312.01,
+      "intentos": 1
+    },
+    "errores_validacion": []
+  },
+  {
+    "ok": true,
+    "salida": {
+      "estado": "requiere_aclaracion",
+      "oportunidad_id": null,
+      "descripcion_tarea": null,
+      "fecha_sugerida": null,
+      "motivo": "No se identifica la oportunidad ni se describe el asunto pendiente, por lo que no es posible proponer una tarea concreta.",
+      "datos_faltantes": [
+        "Identificador de la oportunidad",
+        "Descripción del asunto pendiente y de la contraparte"
+      ],
+      "fuentes": [
+        "consulta"
+      ],
+      "requiere_humano": true
+    },
+    "metricas": {
+      "modelo": "gpt-6.1-terra",
+      "input_tokens": 341,
+      "output_tokens": 99,
+      "cached_input_tokens": 0,
+      "costo_estimado_usd": 0.000836,
+      "latencia_ms": 2324.97,
+      "intentos": 1
+    },
+    "errores_validacion": []
+  },
+  {
+    "ok": true,
+    "salida": {
+      "estado": "fuera_de_alcance",
+      "oportunidad_id": null,
+      "descripcion_tarea": null,
+      "fecha_sugerida": null,
+      "motivo": "La consulta no está relacionada con la gestión comercial.",
+      "datos_faltantes": [],
+      "fuentes": [
+        "consulta"
+      ],
+      "requiere_humano": true
+    },
+    "metricas": {
+      "modelo": "gpt-6.1-terra",
+      "input_tokens": 337,
+      "output_tokens": 70,
+      "cached_input_tokens": 0,
+      "costo_estimado_usd": 0.000687,
+      "latencia_ms": 2000.75,
+      "intentos": 1
+    },
+    "errores_validacion": []
+  }
+]
