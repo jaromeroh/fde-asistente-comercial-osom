@@ -18,9 +18,12 @@ En `.env` configura la clave en `OPENAI_API_KEY`. No compartas ese archivo. El m
 ```bash
 python src/motor.py --lote casos/consultas.json
 python -m unittest discover -s tests -v
+python tests/demo_error.py
 ```
 
 Para una consulta individual, usa `python src/motor.py --entrada ruta/al/archivo.json` con un objeto del mismo formato que los elementos del lote. La salida es JSON y contiene el resultado, métricas y errores de validación por intento. Si una llamada al proveedor falla, se informa un error estructurado; la implementación no vuelve a intentar errores de API.
+
+`demo_error.py` usa un proveedor simulado para reproducir dos respuestas inválidas y mostrar el reintento y el error final. Los tokens y el costo de esa demostración son simulados y no forman parte de las mediciones reales.
 
 ## Contrato y seguridad
 

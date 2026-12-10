@@ -1,0 +1,39 @@
+Proveedor simulado: dos respuestas inválidas controladas
+{
+  "ok": false,
+  "error": {
+    "codigo": "SALIDA_INVALIDA",
+    "errores": [
+      {
+        "campo": "motivo",
+        "tipo": "string_too_short",
+        "mensaje": "String should have at least 10 characters"
+      }
+    ]
+  },
+  "metricas": {
+    "modelo": "gpt-6.1-terra",
+    "input_tokens": 200,
+    "output_tokens": 40,
+    "cached_input_tokens": 0,
+    "costo_estimado_usd": 0.0004,
+    "latencia_ms": 4.14,
+    "intentos": 2
+  },
+  "errores_validacion": [
+    [
+      {
+        "campo": "motivo",
+        "tipo": "string_too_short",
+        "mensaje": "String should have at least 10 characters"
+      }
+    ],
+    [
+      {
+        "campo": "motivo",
+        "tipo": "string_too_short",
+        "mensaje": "String should have at least 10 characters"
+      }
+    ]
+  ]
+}
