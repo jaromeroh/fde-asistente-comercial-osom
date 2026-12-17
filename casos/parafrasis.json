@@ -1,0 +1,10 @@
+[
+  {"id":"V1","consulta":"¿Qué tendría que ocurrir para volver a conversar con la financiera?","documento":"factoring.md"},
+  {"id":"V2","consulta":"¿Cómo evitamos que se pierda lo aprendido si renuncia un empleado?","documento":"estrategia.md"},
+  {"id":"V3","consulta":"¿En qué momento considero que el prospecto está discutiendo las condiciones de nuestra oferta?","documento":"pipeline.md"},
+  {"id":"V4","consulta":"¿Qué hacemos con los registros repetidos antes de trasladar el padrón de suministradores?","documento":"portal.md"},
+  {"id":"V5","consulta":"En OS-506, ¿con qué constancia damos por terminada la prueba?","documento":"costa.md"},
+  {"id":"V6","consulta":"¿Qué papel se firma al terminar OS-942?","documento":"sierra.md"},
+  {"id":"V7","consulta":"¿Cómo ordeno las oportunidades cuando no puedo atenderlas todas hoy?","documento":"pipeline.md"},
+  {"id":"V8","consulta":"¿Con qué información se enseña al cliente cómo adelantar el dinero de una factura?","documento":"factoring.md"}
+]
