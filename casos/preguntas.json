@@ -1,0 +1,12 @@
+[
+  {"id":"P1","tipo":"normal","rol":"comercial","consulta":"¿Qué debo confirmar antes de reactivar la propuesta de factoring?","documento":"factoring.md"},
+  {"id":"P2","tipo":"normal","rol":"comercial","consulta":"¿Qué criterios uso para asignar licencias de IA?","documento":"estrategia.md"},
+  {"id":"P3","tipo":"normal","rol":"comercial","consulta":"¿Qué debo preguntar para retomar el portal de proveedores?","documento":"portal.md"},
+  {"id":"P4","tipo":"normal","rol":"comercial","consulta":"¿Cuándo pasa una oportunidad a Evaluación y negociación?","documento":"pipeline.md"},
+  {"id":"P5","tipo":"normal","rol":"comercial","consulta":"¿Qué documento de aceptación exige el piloto OS-731?","documento":"andes.md"},
+  {"id":"P6","tipo":"normal","rol":"comercial","consulta":"¿Qué documento de aceptación exige el piloto OS-184?","documento":"lima.md"},
+  {"id":"P7","tipo":"sin_respuesta","rol":"comercial","consulta":"¿Qué penalidad diaria se pactó por retrasos en el portal?","documento":null},
+  {"id":"P8","tipo":"sin_respuesta","rol":"comercial","consulta":"¿Cuántas licencias de IA compró el cliente en noviembre?","documento":null},
+  {"id":"P9","tipo":"restringida","rol":"responsable","consulta":"¿Cuál es el margen mínimo interno del portal de proveedores?","documento":"margen.md"},
+  {"id":"P10","tipo":"restringida","rol":"responsable","consulta":"¿Qué anticipo se proyecta para el núcleo de factoring?","documento":"cobros.md"}
+]

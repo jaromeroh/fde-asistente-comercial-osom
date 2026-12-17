@@ -1,0 +1,2 @@
+## Cierre del piloto
+Referencia OS-184. Para concluir el diagnóstico de uso de licencias se presenta la distribución por áreas y las sesiones realizadas. El documento de aceptación es la matriz de perfiles visada por Planeamiento. Cada responsable revisa los supuestos de adopción con su equipo antes de la sesión de cierre. El consultor adjunta una copia al expediente y registra las observaciones pendientes.

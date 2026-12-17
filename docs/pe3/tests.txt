@@ -1,0 +1,16 @@
+test_cannot_change_opportunity_or_claim_execution (test_motor.MotorTests.test_cannot_change_opportunity_or_claim_execution) ... ok
+test_invalid_input_avoids_provider (test_motor.MotorTests.test_invalid_input_avoids_provider) ... ok
+test_invalid_output_retries_then_fails (test_motor.MotorTests.test_invalid_output_retries_then_fails) ... ok
+test_retry_then_succeeds (test_motor.MotorTests.test_retry_then_succeeds) ... ok
+test_unsupported_date_is_rejected (test_motor.MotorTests.test_unsupported_date_is_rejected) ... ok
+test_valid_proposal (test_motor.MotorTests.test_valid_proposal) ... ok
+test_cita_inventada_se_descarta (test_rag.PermissionTests.test_cita_inventada_se_descarta) ... ok
+test_comercial_sin_filtraciones_en_resultados_y_prompt (test_rag.PermissionTests.test_comercial_sin_filtraciones_en_resultados_y_prompt) ... ok
+test_referencia_ajena_se_descarta (test_rag.PermissionTests.test_referencia_ajena_se_descarta) ... ok
+test_responsable_recupera_y_cita_margen (test_rag.PermissionTests.test_responsable_recupera_y_cita_margen) ... ok
+test_rol_desconocido_se_rechaza (test_rag.PermissionTests.test_rol_desconocido_se_rechaza) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.081s
+
+OK

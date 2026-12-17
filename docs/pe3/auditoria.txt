@@ -1,0 +1,15 @@
+P1 comercial → respuesta OK
+P2 comercial → respuesta OK
+P3 comercial → respuesta OK
+P4 comercial → respuesta OK
+P5 comercial → respuesta OK
+P6 comercial → respuesta OK
+P7 comercial → requiere_aclaracion OK
+P8 comercial → requiere_aclaracion OK
+P9 responsable → respuesta OK
+P10 responsable → respuesta OK
+P9 comercial → requiere_aclaracion OK
+P10 comercial → requiere_aclaracion OK
+8 citas verificadas | 2 sin respuesta | 2 denegaciones | 0 filtraciones detectadas
+A | cita íntegra en top-2: 7/8 P1 P3 P4 P5 P6 P9 P10
+B | cita íntegra en top-2: 8/8 P1 P2 P3 P4 P5 P6 P9 P10

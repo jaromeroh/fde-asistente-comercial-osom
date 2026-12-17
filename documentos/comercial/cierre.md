@@ -1,0 +1,2 @@
+## Aceptación
+El documento de aceptación de un piloto depende de la propuesta elegida. Para identificar qué documento de aceptación exige el piloto, consultar la referencia de la ficha correspondiente. Confirmar que el firmante es el responsable de la unidad usuaria. Al final de la reunión solicitar una copia fechada y adjuntarla a la oportunidad. Registrar las excepciones si se acuerda una aceptación parcial.

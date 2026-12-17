@@ -1,0 +1,2 @@
+## Cierre del piloto
+Referencia OS-731. El equipo de compras comprueba el alta de tres proveedores con expedientes de prueba. El documento de aceptación es el acta de conformidad firmada por Compras. El responsable confirma que las observaciones del piloto quedaron resueltas antes de solicitar la firma. Si el cliente pide cambios se conserva la versión anterior y se agenda una reunión de revisión con el administrador.

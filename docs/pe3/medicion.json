@@ -1,0 +1,677 @@
+{
+  "k": 2,
+  "configuraciones": {
+    "A": [
+      32,
+      6
+    ],
+    "B": [
+      96,
+      12
+    ]
+  },
+  "resultados": {
+    "A": [
+      {
+        "id": "P1",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué debo confirmar antes de reactivar la propuesta de factoring?",
+        "documento": "factoring.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "factoring:1:3"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "cierre:1:2"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P2",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué criterios uso para asignar licencias de IA?",
+        "documento": "estrategia.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:2"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:3"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:3"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P3",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué debo preguntar para retomar el portal de proveedores?",
+        "documento": "portal.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "factoring:1:3"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "portal:2:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "portal:2:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P4",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Cuándo pasa una oportunidad a Evaluación y negociación?",
+        "documento": "pipeline.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "cierre:1:3"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "cierre:1:3"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "cierre:1:3"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P5",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué documento de aceptación exige el piloto OS-731?",
+        "documento": "andes.md",
+        "ranks": {
+          "vector": {
+            "posicion": 3,
+            "top": [
+              "cierre:1:1",
+              "sierra:1:1"
+            ],
+            "hit": false
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "andes:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "andes:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P6",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué documento de aceptación exige el piloto OS-184?",
+        "documento": "lima.md",
+        "ranks": {
+          "vector": {
+            "posicion": 5,
+            "top": [
+              "cierre:1:1",
+              "sierra:1:1"
+            ],
+            "hit": false
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "lima:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 2,
+            "top": [
+              "cierre:1:1",
+              "lima:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P7",
+        "tipo": "sin_respuesta",
+        "rol": "comercial",
+        "consulta": "¿Qué penalidad diaria se pactó por retrasos en el portal?",
+        "documento": null,
+        "ranks": {
+          "vector": {
+            "posicion": null,
+            "top": [
+              "portal:1:1",
+              "cierre:1:3"
+            ],
+            "hit": null
+          },
+          "bm25": {
+            "posicion": null,
+            "top": [
+              "portal:1:1"
+            ],
+            "hit": null
+          },
+          "hibrida": {
+            "posicion": null,
+            "top": [
+              "portal:1:1",
+              "cierre:1:3"
+            ],
+            "hit": null
+          }
+        }
+      },
+      {
+        "id": "P8",
+        "tipo": "sin_respuesta",
+        "rol": "comercial",
+        "consulta": "¿Cuántas licencias de IA compró el cliente en noviembre?",
+        "documento": null,
+        "ranks": {
+          "vector": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:2"
+            ],
+            "hit": null
+          },
+          "bm25": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:2"
+            ],
+            "hit": null
+          },
+          "hibrida": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "estrategia:1:2"
+            ],
+            "hit": null
+          }
+        }
+      },
+      {
+        "id": "P9",
+        "tipo": "restringida",
+        "rol": "responsable",
+        "consulta": "¿Cuál es el margen mínimo interno del portal de proveedores?",
+        "documento": "margen.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "margen:1:2"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "portal:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "portal:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P10",
+        "tipo": "restringida",
+        "rol": "responsable",
+        "consulta": "¿Qué anticipo se proyecta para el núcleo de factoring?",
+        "documento": "cobros.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "cobros:1:2"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "cobros:1:2"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "cobros:1:2"
+            ],
+            "hit": true
+          }
+        }
+      }
+    ],
+    "B": [
+      {
+        "id": "P1",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué debo confirmar antes de reactivar la propuesta de factoring?",
+        "documento": "factoring.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "factoring:2:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "factoring:1:1",
+              "pipeline:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P2",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué criterios uso para asignar licencias de IA?",
+        "documento": "estrategia.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "lima:1:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "lima:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "estrategia:1:1",
+              "lima:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P3",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué debo preguntar para retomar el portal de proveedores?",
+        "documento": "portal.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "pipeline:1:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "portal:2:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "portal:1:1",
+              "portal:2:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P4",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Cuándo pasa una oportunidad a Evaluación y negociación?",
+        "documento": "pipeline.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "factoring:1:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "pipeline:2:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "pipeline:1:1",
+              "pipeline:2:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P5",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué documento de aceptación exige el piloto OS-731?",
+        "documento": "andes.md",
+        "ranks": {
+          "vector": {
+            "posicion": 3,
+            "top": [
+              "cierre:1:1",
+              "sierra:1:1"
+            ],
+            "hit": false
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "andes:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "andes:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P6",
+        "tipo": "normal",
+        "rol": "comercial",
+        "consulta": "¿Qué documento de aceptación exige el piloto OS-184?",
+        "documento": "lima.md",
+        "ranks": {
+          "vector": {
+            "posicion": 5,
+            "top": [
+              "cierre:1:1",
+              "sierra:1:1"
+            ],
+            "hit": false
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "lima:1:1",
+              "cierre:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 2,
+            "top": [
+              "cierre:1:1",
+              "lima:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P7",
+        "tipo": "sin_respuesta",
+        "rol": "comercial",
+        "consulta": "¿Qué penalidad diaria se pactó por retrasos en el portal?",
+        "documento": null,
+        "ranks": {
+          "vector": {
+            "posicion": null,
+            "top": [
+              "portal:1:1",
+              "pipeline:2:1"
+            ],
+            "hit": null
+          },
+          "bm25": {
+            "posicion": null,
+            "top": [
+              "portal:1:1"
+            ],
+            "hit": null
+          },
+          "hibrida": {
+            "posicion": null,
+            "top": [
+              "portal:1:1",
+              "pipeline:2:1"
+            ],
+            "hit": null
+          }
+        }
+      },
+      {
+        "id": "P8",
+        "tipo": "sin_respuesta",
+        "rol": "comercial",
+        "consulta": "¿Cuántas licencias de IA compró el cliente en noviembre?",
+        "documento": null,
+        "ranks": {
+          "vector": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "factoring:1:1"
+            ],
+            "hit": null
+          },
+          "bm25": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "lima:1:1"
+            ],
+            "hit": null
+          },
+          "hibrida": {
+            "posicion": null,
+            "top": [
+              "estrategia:1:1",
+              "lima:1:1"
+            ],
+            "hit": null
+          }
+        }
+      },
+      {
+        "id": "P9",
+        "tipo": "restringida",
+        "rol": "responsable",
+        "consulta": "¿Cuál es el margen mínimo interno del portal de proveedores?",
+        "documento": "margen.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "portal:1:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "portal:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "margen:1:1",
+              "portal:1:1"
+            ],
+            "hit": true
+          }
+        }
+      },
+      {
+        "id": "P10",
+        "tipo": "restringida",
+        "rol": "responsable",
+        "consulta": "¿Qué anticipo se proyecta para el núcleo de factoring?",
+        "documento": "cobros.md",
+        "ranks": {
+          "vector": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "factoring:1:1"
+            ],
+            "hit": true
+          },
+          "bm25": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "factoring:1:1"
+            ],
+            "hit": true
+          },
+          "hibrida": {
+            "posicion": 1,
+            "top": [
+              "cobros:1:1",
+              "factoring:1:1"
+            ],
+            "hit": true
+          }
+        }
+      }
+    ]
+  }
+}
