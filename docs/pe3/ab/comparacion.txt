@@ -1,0 +1,6 @@
+A Hit@2 (vector, BM25, híbrida): [6, 8, 8] | calidad: 9 / 10 | controles: 2 / 2
+Latencia media (ms): 3162.65 | consumo: {'input_tokens': 5176, 'cached_tokens': 0, 'output_tokens': 443, 'usd': 0.007391, 'llamadas': 17}
+Validación Hit@2: [8, 5, 7]
+B Hit@2 (vector, BM25, híbrida): [6, 8, 8] | calidad: 10 / 10 | controles: 2 / 2
+Latencia media (ms): 3158.36 | consumo: {'input_tokens': 6034, 'cached_tokens': 0, 'output_tokens': 489, 'usd': 0.008479, 'llamadas': 18}
+Validación Hit@2: [8, 6, 7]

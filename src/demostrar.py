@@ -14,10 +14,14 @@ class Trace:
         self.provider = OpenAIProvider()
 
     def complete(self, instructions, payload):
-        self.instructions = instructions
-        self.payload = payload
-        self.raw = self.provider.complete(instructions, payload)
-        return self.raw
+        raw = self.provider.complete(instructions, payload)
+        self.calls.append({"instrucciones": instructions, "entrada": json.loads(payload),
+                           "respuesta": raw.model_dump()})
+        if self.raw is None:
+            self.instructions = instructions
+            self.payload = payload
+            self.raw = raw
+        return raw
 
 
 def demo():
@@ -27,16 +31,17 @@ def demo():
     for case in QUESTIONS + [dict(c, rol="comercial") for c in QUESTIONS if c["tipo"] == "restringida"]:
         entry = Entrada(consulta=case["consulta"], fecha_referencia=date.today())
         trace.raw = None
+        trace.calls = []
         answer = Assistant(search, Usuario(case["rol"]), trace).responder(entry)
         if trace.raw is None:
             raise RuntimeError("No se obtuvo respuesta del modelo. Revisa la conexión y el modelo.")
         if case["rol"] == "comercial":
             for forbidden in ("34 %", "3.260", "margen.md", "cobros.md", "margen:", "cobros:"):
-                if forbidden in trace.payload + trace.instructions + answer.model_dump_json():
+                if forbidden in json.dumps(trace.calls, ensure_ascii=False) + answer.model_dump_json():
                     raise RuntimeError("Se detectó contenido restringido")
         rows.append({"id": case["id"], "rol": case["rol"], "fecha": entry.fecha_referencia.isoformat(),
                      "modelo": trace.provider.model, "instrucciones": trace.instructions,
-                     "solicitud": json.loads(trace.payload), "proveedor": trace.raw.model_dump(),
+                     "llamadas": trace.calls, "solicitud": json.loads(trace.payload), "proveedor": trace.raw.model_dump(),
                      "salida": answer.model_dump(mode="json")})
         print(case["id"], case["rol"], answer.respuesta, answer.requiere_humano, flush=True)
         (DATA / "respuestas.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

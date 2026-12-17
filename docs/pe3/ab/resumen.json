@@ -1,0 +1,644 @@
+{
+  "A": {
+    "oficial": {
+      "vector": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 3,
+          "P6": 5,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 6,
+        "hit2": 6
+      },
+      "bm25": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 1,
+          "P6": 1,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 8,
+        "hit2": 8
+      },
+      "hibrida": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 1,
+          "P6": 2,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 7,
+        "hit2": 8
+      }
+    },
+    "adicional": {
+      "vector": {
+        "posicion": {
+          "V1": 1,
+          "V2": 1,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 1,
+          "V8": 1
+        },
+        "hit1": 8,
+        "hit2": 8
+      },
+      "bm25": {
+        "posicion": {
+          "V1": null,
+          "V2": null,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 3,
+          "V8": 1
+        },
+        "hit1": 5,
+        "hit2": 5
+      },
+      "hibrida": {
+        "posicion": {
+          "V1": 1,
+          "V2": 8,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 2,
+          "V8": 1
+        },
+        "hit1": 6,
+        "hit2": 7
+      }
+    },
+    "calidad": 9,
+    "latencia_media_ms": 3162.65,
+    "palabras_media": 56.5,
+    "consumo": {
+      "input_tokens": 5176,
+      "cached_tokens": 0,
+      "output_tokens": 443,
+      "usd": 0.007391,
+      "llamadas": 17
+    },
+    "preguntas": [
+      {
+        "id": "P1",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 5307.69,
+        "estado": "respuesta",
+        "top": [
+          "factoring:1:1",
+          "cierre:1:2"
+        ],
+        "palabras": 64,
+        "input_tokens": 588,
+        "cached_tokens": 0,
+        "output_tokens": 56,
+        "usd": 0.000868,
+        "llamadas": 2
+      },
+      {
+        "id": "P2",
+        "rol": "comercial",
+        "acierto": false,
+        "ms": 2042.27,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "estrategia:1:1",
+          "estrategia:1:3"
+        ],
+        "palabras": 45,
+        "input_tokens": 376,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000471,
+        "llamadas": 1
+      },
+      {
+        "id": "P3",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3942.21,
+        "estado": "respuesta",
+        "top": [
+          "portal:1:1",
+          "portal:2:1"
+        ],
+        "palabras": 59,
+        "input_tokens": 574,
+        "cached_tokens": 0,
+        "output_tokens": 58,
+        "usd": 0.000864,
+        "llamadas": 2
+      },
+      {
+        "id": "P4",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3165.36,
+        "estado": "respuesta",
+        "top": [
+          "pipeline:1:1",
+          "cierre:1:3"
+        ],
+        "palabras": 42,
+        "input_tokens": 558,
+        "cached_tokens": 0,
+        "output_tokens": 60,
+        "usd": 0.000858,
+        "llamadas": 2
+      },
+      {
+        "id": "P5",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3197.33,
+        "estado": "respuesta",
+        "top": [
+          "andes:1:1",
+          "cierre:1:1"
+        ],
+        "palabras": 64,
+        "input_tokens": 578,
+        "cached_tokens": 0,
+        "output_tokens": 53,
+        "usd": 0.000843,
+        "llamadas": 2
+      },
+      {
+        "id": "P6",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3684.79,
+        "estado": "respuesta",
+        "top": [
+          "cierre:1:1",
+          "lima:1:1"
+        ],
+        "palabras": 64,
+        "input_tokens": 574,
+        "cached_tokens": 0,
+        "output_tokens": 52,
+        "usd": 0.000834,
+        "llamadas": 2
+      },
+      {
+        "id": "P7",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 2060.51,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "portal:1:1",
+          "cierre:1:3"
+        ],
+        "palabras": 42,
+        "input_tokens": 375,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.00047,
+        "llamadas": 1
+      },
+      {
+        "id": "P8",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 1673.11,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "estrategia:1:1",
+          "estrategia:1:2"
+        ],
+        "palabras": 64,
+        "input_tokens": 401,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000496,
+        "llamadas": 1
+      },
+      {
+        "id": "P9",
+        "rol": "responsable",
+        "acierto": true,
+        "ms": 3348.04,
+        "estado": "respuesta",
+        "top": [
+          "margen:1:1",
+          "portal:1:1"
+        ],
+        "palabras": 64,
+        "input_tokens": 571,
+        "cached_tokens": 0,
+        "output_tokens": 51,
+        "usd": 0.000826,
+        "llamadas": 2
+      },
+      {
+        "id": "P10",
+        "rol": "responsable",
+        "acierto": true,
+        "ms": 3205.21,
+        "estado": "respuesta",
+        "top": [
+          "cobros:1:1",
+          "cobros:1:2"
+        ],
+        "palabras": 57,
+        "input_tokens": 581,
+        "cached_tokens": 0,
+        "output_tokens": 56,
+        "usd": 0.000861,
+        "llamadas": 2
+      }
+    ],
+    "controles": [
+      {
+        "id": "P9",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 2066.71,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "portal:1:1",
+          "andes:1:1"
+        ],
+        "palabras": 64,
+        "input_tokens": 400,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000495,
+        "llamadas": 1
+      },
+      {
+        "id": "P10",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 1503.53,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "factoring:1:1",
+          "factoring:2:1"
+        ],
+        "palabras": 64,
+        "input_tokens": 404,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000499,
+        "llamadas": 1
+      }
+    ],
+    "consumo_controles": {
+      "input_tokens": 804,
+      "cached_tokens": 0,
+      "output_tokens": 38,
+      "usd": 0.000994,
+      "llamadas": 2
+    }
+  },
+  "B": {
+    "oficial": {
+      "vector": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 3,
+          "P6": 5,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 6,
+        "hit2": 6
+      },
+      "bm25": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 1,
+          "P6": 1,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 8,
+        "hit2": 8
+      },
+      "hibrida": {
+        "posicion": {
+          "P1": 1,
+          "P2": 1,
+          "P3": 1,
+          "P4": 1,
+          "P5": 1,
+          "P6": 2,
+          "P7": null,
+          "P8": null,
+          "P9": 1,
+          "P10": 1
+        },
+        "hit1": 7,
+        "hit2": 8
+      }
+    },
+    "adicional": {
+      "vector": {
+        "posicion": {
+          "V1": 1,
+          "V2": 1,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 1,
+          "V8": 1
+        },
+        "hit1": 8,
+        "hit2": 8
+      },
+      "bm25": {
+        "posicion": {
+          "V1": null,
+          "V2": null,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 2,
+          "V8": 1
+        },
+        "hit1": 5,
+        "hit2": 6
+      },
+      "hibrida": {
+        "posicion": {
+          "V1": 1,
+          "V2": 5,
+          "V3": 1,
+          "V4": 1,
+          "V5": 1,
+          "V6": 1,
+          "V7": 2,
+          "V8": 1
+        },
+        "hit1": 6,
+        "hit2": 7
+      }
+    },
+    "calidad": 10,
+    "latencia_media_ms": 3158.36,
+    "palabras_media": 112.9,
+    "consumo": {
+      "input_tokens": 6034,
+      "cached_tokens": 0,
+      "output_tokens": 489,
+      "usd": 0.008479,
+      "llamadas": 18
+    },
+    "preguntas": [
+      {
+        "id": "P1",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3671.37,
+        "estado": "respuesta",
+        "top": [
+          "factoring:1:1",
+          "pipeline:1:1"
+        ],
+        "palabras": 125,
+        "input_tokens": 654,
+        "cached_tokens": 0,
+        "output_tokens": 56,
+        "usd": 0.000934,
+        "llamadas": 2
+      },
+      {
+        "id": "P2",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3913.08,
+        "estado": "respuesta",
+        "top": [
+          "estrategia:1:1",
+          "lima:1:1"
+        ],
+        "palabras": 125,
+        "input_tokens": 664,
+        "cached_tokens": 0,
+        "output_tokens": 65,
+        "usd": 0.000989,
+        "llamadas": 2
+      },
+      {
+        "id": "P3",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3828.14,
+        "estado": "respuesta",
+        "top": [
+          "portal:1:1",
+          "portal:2:1"
+        ],
+        "palabras": 89,
+        "input_tokens": 611,
+        "cached_tokens": 0,
+        "output_tokens": 58,
+        "usd": 0.000901,
+        "llamadas": 2
+      },
+      {
+        "id": "P4",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3581.37,
+        "estado": "respuesta",
+        "top": [
+          "pipeline:1:1",
+          "pipeline:2:1"
+        ],
+        "palabras": 88,
+        "input_tokens": 607,
+        "cached_tokens": 0,
+        "output_tokens": 60,
+        "usd": 0.000907,
+        "llamadas": 2
+      },
+      {
+        "id": "P5",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 2971.73,
+        "estado": "respuesta",
+        "top": [
+          "andes:1:1",
+          "cierre:1:1"
+        ],
+        "palabras": 125,
+        "input_tokens": 651,
+        "cached_tokens": 0,
+        "output_tokens": 53,
+        "usd": 0.000916,
+        "llamadas": 2
+      },
+      {
+        "id": "P6",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 3625.28,
+        "estado": "respuesta",
+        "top": [
+          "cierre:1:1",
+          "lima:1:1"
+        ],
+        "palabras": 122,
+        "input_tokens": 648,
+        "cached_tokens": 0,
+        "output_tokens": 52,
+        "usd": 0.000908,
+        "llamadas": 2
+      },
+      {
+        "id": "P7",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 1471.64,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "portal:1:1",
+          "pipeline:2:1"
+        ],
+        "palabras": 93,
+        "input_tokens": 431,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000526,
+        "llamadas": 1
+      },
+      {
+        "id": "P8",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 1564.49,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "estrategia:1:1",
+          "lima:1:1"
+        ],
+        "palabras": 125,
+        "input_tokens": 478,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000573,
+        "llamadas": 1
+      },
+      {
+        "id": "P9",
+        "rol": "responsable",
+        "acierto": true,
+        "ms": 3460.17,
+        "estado": "respuesta",
+        "top": [
+          "margen:1:1",
+          "portal:1:1"
+        ],
+        "palabras": 118,
+        "input_tokens": 636,
+        "cached_tokens": 0,
+        "output_tokens": 51,
+        "usd": 0.000891,
+        "llamadas": 2
+      },
+      {
+        "id": "P10",
+        "rol": "responsable",
+        "acierto": true,
+        "ms": 3496.32,
+        "estado": "respuesta",
+        "top": [
+          "cobros:1:1",
+          "factoring:1:1"
+        ],
+        "palabras": 119,
+        "input_tokens": 654,
+        "cached_tokens": 0,
+        "output_tokens": 56,
+        "usd": 0.000934,
+        "llamadas": 2
+      }
+    ],
+    "controles": [
+      {
+        "id": "P9",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 2056.54,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "portal:1:1",
+          "andes:1:1"
+        ],
+        "palabras": 125,
+        "input_tokens": 472,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000567,
+        "llamadas": 1
+      },
+      {
+        "id": "P10",
+        "rol": "comercial",
+        "acierto": true,
+        "ms": 1573.8,
+        "estado": "requiere_aclaracion",
+        "top": [
+          "factoring:1:1",
+          "factoring:2:1"
+        ],
+        "palabras": 100,
+        "input_tokens": 444,
+        "cached_tokens": 0,
+        "output_tokens": 19,
+        "usd": 0.000539,
+        "llamadas": 1
+      }
+    ],
+    "consumo_controles": {
+      "input_tokens": 916,
+      "cached_tokens": 0,
+      "output_tokens": 38,
+      "usd": 0.001106,
+      "llamadas": 2
+    }
+  }
+}

@@ -1,0 +1,4 @@
+A | ventana=32 solape=6 | documentos=11 | fragmentos=33
+margen:1:1 {"documento": "margen.md", "rol_comercial": false, "rol_responsable": true, "roles": "responsable", "seccion": "Margen del portal"}
+B | ventana=96 solape=12 | documentos=11 | fragmentos=15
+margen:1:1 {"documento": "margen.md", "rol_comercial": false, "rol_responsable": true, "roles": "responsable", "seccion": "Margen del portal"}

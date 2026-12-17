@@ -1,0 +1,23 @@
+test_auditoria_falla_si_se_inyecta_un_documento_restringido (test_experimento.ComparisonTests.test_auditoria_falla_si_se_inyecta_un_documento_restringido) ... ok
+test_consumo_sin_doble_conteo_de_cache (test_experimento.ComparisonTests.test_consumo_sin_doble_conteo_de_cache) ... ok
+test_reproduccion_de_las_24_consultas (test_experimento.ComparisonTests.test_reproduccion_de_las_24_consultas) ... ok
+test_cannot_change_opportunity_or_claim_execution (test_motor.MotorTests.test_cannot_change_opportunity_or_claim_execution) ... ok
+test_invalid_input_avoids_provider (test_motor.MotorTests.test_invalid_input_avoids_provider) ... ok
+test_invalid_output_retries_then_fails (test_motor.MotorTests.test_invalid_output_retries_then_fails) ... ok
+test_retry_then_succeeds (test_motor.MotorTests.test_retry_then_succeeds) ... ok
+test_unsupported_date_is_rejected (test_motor.MotorTests.test_unsupported_date_is_rejected) ... ok
+test_valid_proposal (test_motor.MotorTests.test_valid_proposal) ... ok
+test_cita_inventada_se_descarta (test_rag.PermissionTests.test_cita_inventada_se_descarta) ... ok
+test_comercial_sin_filtraciones_en_resultados_y_prompt (test_rag.PermissionTests.test_comercial_sin_filtraciones_en_resultados_y_prompt) ... ok
+test_importe_exige_un_dato_cuantitativo (test_rag.PermissionTests.test_importe_exige_un_dato_cuantitativo) ... ok
+test_penalidad_rechaza_cita_literal_irrelevante (test_rag.PermissionTests.test_penalidad_rechaza_cita_literal_irrelevante) ... ok
+test_referencia_ajena_se_descarta (test_rag.PermissionTests.test_referencia_ajena_se_descarta) ... ok
+test_responsable_recupera_y_cita_margen (test_rag.PermissionTests.test_responsable_recupera_y_cita_margen) ... ok
+test_rol_desconocido_se_rechaza (test_rag.PermissionTests.test_rol_desconocido_se_rechaza) ... ok
+test_sin_conexion_se_deriva_sin_exponer_errores (test_rag.PermissionTests.test_sin_conexion_se_deriva_sin_exponer_errores) ... ok
+test_verificador_rechaza_cita_sin_respuesta (test_rag.PermissionTests.test_verificador_rechaza_cita_sin_respuesta) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.080s
+
+OK
